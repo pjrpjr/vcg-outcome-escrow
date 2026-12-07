@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "vcg-outcome-escrow"
-version = "1.0.0"
+version = "1.1.0"
 description = "Zero-dependency exact-rational (fractions.Fraction) Generalized VCG Clarke-Pivot clearing, DSIC auditor, AST-sandboxed black-box outcome verifier, and hash-chained conservation escrow."
 readme = "README.md"
 license = {text = "MIT"}
